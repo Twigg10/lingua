@@ -1,0 +1,91 @@
+{
+  "id": "de",
+  "name": "გერმანული",
+  "native": "Deutsch",
+  "code": "DE",
+  "tts": "de-DE",
+  "color": "#6EE7A8",
+  "words": [
+    {
+      "w": "Hallo",
+      "t": "გამარჯობა",
+      "cat": "მისალმება"
+    },
+    {
+      "w": "Danke",
+      "t": "მადლობა",
+      "cat": "მისალმება"
+    },
+    {
+      "w": "Bitte",
+      "t": "გთხოვ",
+      "cat": "მისალმება"
+    },
+    {
+      "w": "Ja",
+      "t": "კი"
+    },
+    {
+      "w": "Nein",
+      "t": "არა"
+    },
+    {
+      "w": "Haus",
+      "t": "სახლი"
+    },
+    {
+      "w": "Wasser",
+      "t": "წყალი"
+    },
+    {
+      "w": "Brot",
+      "t": "პური"
+    },
+    {
+      "w": "Buch",
+      "t": "წიგნი"
+    },
+    {
+      "w": "Stadt",
+      "t": "ქალაქი"
+    },
+    {
+      "w": "gut",
+      "t": "კარგი"
+    },
+    {
+      "w": "groß",
+      "t": "დიდი"
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Wie geht es dir?",
+      "t": "როგორ ხარ?"
+    },
+    {
+      "s": "Ich heiße Nika",
+      "t": "მე ნიკა მქვია"
+    },
+    {
+      "s": "Ich verstehe nicht",
+      "t": "ვერ გავიგე"
+    },
+    {
+      "s": "Wo ist der Bahnhof?",
+      "t": "სად არის სადგური?"
+    }
+  ],
+  "tests": [
+    {
+      "q": "„Ich ___ Deutsch“ (ვსწავლობ):",
+      "options": [
+        "lerne",
+        "lernt",
+        "lernen",
+        "lernst"
+      ],
+      "answer": "lerne"
+    }
+  ]
+}
